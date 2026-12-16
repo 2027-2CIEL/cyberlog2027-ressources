@@ -40,11 +40,11 @@ Les trois zones de Git :
 
 L'enseignant fournit un **dépôt modèle** (*template repository*) : `cyberlog2027-etudiant`.
 
-1. Un seul membre du groupe, sur la page du dépôt modèle : **Use this template → Create a new repository**. Propriétaire : l'organisation **LPROJET**. Nom : `cyberlog2027-g1` ou `cyberlog2027-g2` (selon votre groupe). Cochez **Include all branches** (sinon les branches `fourni/`, `bonus/` et `depart-seance-...` ne sont pas copiées). Le contenu est copié **sans** l'historique du modèle.
+1. Un seul membre du groupe, sur la page du dépôt modèle : **Use this template → Create a new repository**. Propriétaire : l'organisation **2027-2CIEL**. Nom : `cyberlog2027-g1` ou `cyberlog2027-g2` (selon votre groupe). Cochez **Include all branches** (sinon les branches `fourni/`, `bonus/` et `depart-seance-...` ne sont pas copiées). Le contenu est copié **sans** l'historique du modèle.
 2. *Settings → Collaborators* : ajouter les membres du groupe **et l'enseignant**.
 3. **Chacun** clone sur son poste, **en console** (terminal de Visual Studio : *Affichage → Terminal*, ou Git Bash) :
    ```
-   git clone https://github.com/LPROJET/cyberlog2027-g1.git
+   git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
    cd cyberlog2027-g1
    ```
 4. Ouvrir dans Visual Studio : *Fichier → Ouvrir → Dossier…* et choisir le dossier cloné. Visual Studio ne sert qu'à **ouvrir, compiler et déboguer** ; **tout Git se fait en console**.

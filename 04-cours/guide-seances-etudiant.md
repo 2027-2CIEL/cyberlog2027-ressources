@@ -15,7 +15,7 @@ Chaque séance commence par le **point de séance** (10 min, mené par le Scrum 
 Installer Visual Studio 2022 (C++ et CMake), Git, un compte GitHub. Lire `docs/00-presentation-et-planning.md`.
 
 ## S1 - Analyse, backlog, dépôt (8/01)
-1. **Dépôt (15 min)** : un membre crée le dépôt depuis le modèle dans LPROJET ; tous clonent (`guide-git-github.md`, § 3), ouvrent le dossier dans Visual Studio, compilent, lancent `tests_unitaires`.
+1. **Dépôt (15 min)** : un membre crée le dépôt depuis le modèle dans 2027-2CIEL ; tous clonent (`guide-git-github.md`, § 3), ouvrent le dossier dans Visual Studio, compilent, lancent `tests_unitaires`.
 2. **Analyse (30 min)** : lisez `docs/01-cahier-des-charges.md`, répondez aux questions sur l'extrait de journal, complétez les exigences.
 3. **Backlog et répartition (30 min)** : estimez les stories, ordonnez-les avec le Product Owner, **répartissez-les par binôme** selon le niveau.
 4. **Diagrammes de cadrage, collectifs (20 min)** : complétez ensemble cas d'utilisation, exigences, déploiement de la CI, blocs.

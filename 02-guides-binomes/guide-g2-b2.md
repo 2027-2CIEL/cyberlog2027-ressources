@@ -1,6 +1,6 @@
 # Guide du binôme G2-B2
 
-Groupe 2 (4 binômes), binôme **B2**. Dépôt du groupe : `LPROJET/cyberlog2027-g2` (organisation LPROJET). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
+Groupe 2 (4 binômes), binôme **B2**. Dépôt du groupe : `2027-2CIEL/cyberlog2027-g2` (organisation 2027-2CIEL). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
 
 ## Vos stories
 

@@ -1,6 +1,6 @@
 # Guide du binôme G1-B3
 
-Groupe 1 (3 binômes), binôme **B3**. Dépôt du groupe : `LPROJET/cyberlog2027-g1` (organisation LPROJET). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
+Groupe 1 (3 binômes), binôme **B3**. Dépôt du groupe : `2027-2CIEL/cyberlog2027-g1` (organisation 2027-2CIEL). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
 
 ## Vos stories
 

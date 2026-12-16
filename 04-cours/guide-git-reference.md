@@ -2,7 +2,7 @@
 
 Ce guide est un **ouvrage de référence** : on y revient quand une commande ou un message d'erreur pose problème. Il complète le guide pas à pas `guide-git-github` (le cycle d'une story, séance par séance) : celui-là dit **quoi faire**, celui-ci explique **pourquoi** et donne **la solution aux problèmes fréquents**.
 
-Les exemples sont ceux de CyberLog : dépôt `cyberlog2027-g1` ou `-g2` dans l'organisation **LPROJET**, branches `feature/us-NN-sujet`, messages `feat: … (US-xx)`.
+Les exemples sont ceux de CyberLog : dépôt `cyberlog2027-g1` ou `-g2` dans l'organisation **2027-2CIEL**, branches `feature/us-NN-sujet`, messages `feat: … (US-xx)`.
 
 > **Tout Git se fait en console** (terminal de Visual Studio, Git Bash ou PowerShell). Visual Studio sert à ouvrir, compiler, tester et déboguer.
 
@@ -71,7 +71,7 @@ Lisez de gauche à droite : `git add`, `git commit`, puis `git push`. `git pull`
 | `git config --global pull.rebase true`        | Un `git pull` range proprement vos commits au lieu de créer des fusions inutiles |                                                                                            |
 | `git config --list`                           | Relire votre configuration                                                                                           |                                                                                            |
 | `git init`                                    | Transformer le dossier courant en dépôt Git                                                                          | `git init`                                             |
-| `git clone <adresse>`                       | Copier un dépôt GitHub existant                                                                                      | `git clone https://github.com/LPROJET/cyberlog2027-g1.git` |
+| `git clone <adresse>`                       | Copier un dépôt GitHub existant                                                                                      | `git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git` |
 
 ### Exemple complet : premier jour
 
@@ -84,7 +84,7 @@ git config --global core.autocrlf true
 git config --global pull.rebase true
 
 cd <votre dossier de travail>
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
+git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
 cd cyberlog2027-g1
 git status
 ```
@@ -96,7 +96,7 @@ Résultat attendu : `On branch main` et `nothing to commit, working tree clean`.
 Un dossier comme `cyberlog2027-g1 (1)` (un ZIP téléchargé deux fois, par exemple) fonctionne, mais certains scripts s'y perdent. Clonez avec `git clone`, qui crée un dossier au nom simple :
 
 ``` bash
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
+git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
 ```
 
 Si vous devez garder un chemin avec espaces, mettez-le entre guillemets : `cd "C:\projets\cyberlog2027-g1 (1)"`.
@@ -241,7 +241,7 @@ Vos commits restent dans votre garage tant que vous ne les envoyez pas. Ces comm
 | Commande                            | À quoi elle sert                                             | Exemple                                                         |
 |----------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
 | `git remote -v`                        | Voir l'adresse du dépôt distant                                                                     | `git remote -v`                                                    |
-| `git remote add origin <adresse>`    | Relier un dépôt local à GitHub                                                                      | `git remote add origin https://github.com/LPROJET/cyberlog2027-g1.git` |
+| `git remote add origin <adresse>`    | Relier un dépôt local à GitHub                                                                      | `git remote add origin https://github.com/2027-2CIEL/cyberlog2027-g1.git` |
 | `git fetch`                            | **Regarder** ce qui est arrivé sur GitHub, sans toucher à vos fichiers                              | `git fetch origin`                                                 |
 | `git pull`                             | **Récupérer et intégrer** le travail des autres (fetch + mise à jour)                               | `git pull`                                                         |
 | `git push`                             | Envoyer vos commits sur GitHub                                                                      | `git push`                                                         |
@@ -667,11 +667,11 @@ La première opération réseau (`git clone`, `git push`) ouvre la fenêtre de c
 Le dépôt **n'est pas créé de zéro** : il vient du modèle de l'enseignante.
 
 1. Sur la page du dépôt modèle `cyberlog2027-etudiant` : **Use this template → Create a new repository**.
-2. Propriétaire : l'organisation **LPROJET**. Nom : `cyberlog2027-g1` ou `cyberlog2027-g2`.
+2. Propriétaire : l'organisation **2027-2CIEL**. Nom : `cyberlog2027-g1` ou `cyberlog2027-g2`.
 3. Cochez **Include all branches** (sinon les branches `fourni/`, `bonus/`, `depart-seance-…` n'existent pas).
 4. *Settings → Collaborators* : ajoutez les membres du groupe **et l'enseignante**.
 
-Les autres membres **clonent** (`git clone https://github.com/LPROJET/cyberlog2027-g1.git`). Ils ne recréent rien.
+Les autres membres **clonent** (`git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git`). Ils ne recréent rien.
 
 ### Étape 4 : les issues et le Kanban
 

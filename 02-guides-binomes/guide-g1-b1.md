@@ -1,6 +1,6 @@
 # Guide du binôme G1-B1
 
-Groupe 1 (3 binômes), binôme **B1**. Dépôt du groupe : `LPROJET/cyberlog2027-g1` (organisation LPROJET). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
+Groupe 1 (3 binômes), binôme **B1**. Dépôt du groupe : `2027-2CIEL/cyberlog2027-g1` (organisation 2027-2CIEL). Ce guide dit, séance par séance, **quoi faire**, **sur quelle branche** et **qui relit**.
 
 ## Vos stories
 
@@ -26,7 +26,7 @@ Total du binôme : **8 points** (les 26 points obligatoires sont répartis entre
 - **Backlog : estimer et ordonner avec le Product Owner** (tous) : 14 stories, 26 points obligatoires. Critères d'acceptation mesurables, ordre des priorités (docs/04-backlog.md).
 - **Répartir les stories par niveau** (tous) : Une ou deux stories par binôme et par sprint, tableau de répartition rempli (guide-equipes-et-roles.md).
 - **Diagrammes de cadrage (collectifs)** (tous) : Cas d'utilisation, exigences, déploiement de la CI, blocs : version « à compléter », sur papier ou Visual Paradigm.
-- **Créer le dépôt du groupe** (B1) : Depuis le modèle cyberlog2027-etudiant dans l'organisation LPROJET, nom cyberlog2027-g1 ; ajouter les binômes et l'enseignante ; tableau Kanban et issues.
+- **Créer le dépôt du groupe** (B1) : Depuis le modèle cyberlog2027-etudiant dans l'organisation 2027-2CIEL, nom cyberlog2027-g1 ; ajouter les binômes et l'enseignante ; tableau Kanban et issues.
 - **Première story : branche et premier test** (B1) : Cloner, ouvrir le dossier dans Visual Studio, compiler, lancer tests_unitaires, créer la branche de US-01 et compléter un premier test « à trous ». Branche : `feature/us-01-charger-logs`.
 
 ### S2 : Sprint 1 : US-01 à US-04, US-10 (ven. 15/01)

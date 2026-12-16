@@ -1,7 +1,7 @@
 # Guide : groupes, binômes, rôles
 
 ## 1. Le principe
-- Un **groupe** = une équipe projet = **un dépôt GitHub** (créé depuis le modèle, dans l'organisation LPROJET).
+- Un **groupe** = une équipe projet = **un dépôt GitHub** (créé depuis le modèle, dans l'organisation 2027-2CIEL).
 - Dans le groupe, on travaille en **binômes** : un **pilote** (il tape) et un **copilote** (il relit, cherche, pense aux cas limites). **On échange les rôles toutes les 30 minutes.**
 - **Groupe 1 : 3 binômes. Groupe 2 : 4 binômes.**
 

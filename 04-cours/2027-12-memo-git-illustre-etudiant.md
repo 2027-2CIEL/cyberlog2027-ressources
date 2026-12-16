@@ -58,7 +58,7 @@ Un **gestionnaire de versions** enregistre l'historique de tous les fichiers d'u
 | Il sert à | enregistrer l'historique, créer des branches, fusionner | partager le dépôt, relire le code (pull requests), suivre les tâches (issues, Kanban) |
 | Sans Internet ? | il fonctionne | il ne fonctionne pas |
 
-Git fonctionne sans GitHub ; GitHub ne fonctionne pas sans Git. Il existe d'autres hébergeurs (GitLab, Bitbucket). Dans le projet, tout est dans l'organisation GitHub **LPROJET**.
+Git fonctionne sans GitHub ; GitHub ne fonctionne pas sans Git. Il existe d'autres hébergeurs (GitLab, Bitbucket). Dans le projet, tout est dans l'organisation GitHub **2027-2CIEL**.
 
 ## 4. Les 4 zones et les 4 états
 
@@ -77,7 +77,7 @@ Git fonctionne sans GitHub ; GitHub ne fonctionne pas sans Git. Il existe d'autr
 | Commande | Rôle | Exemple dans CyberLog |
 |---|---|---|
 | `git config --global user.name "Nom"` | se présenter une fois pour toutes (avec `user.email`) | votre vrai nom, votre e-mail GitHub |
-| `git clone URL` | copier le dépôt de votre groupe, la première fois | `git clone https://github.com/LPROJET/cyberlog2027-g1.git` |
+| `git clone URL` | copier le dépôt de votre groupe, la première fois | `git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git` |
 | `git status` | voir l'état des fichiers | avant chaque `add` et chaque `commit` |
 | `git add fichier` | mettre un fichier dans l'index | `git add src/forcebrute.cpp` |
 | `git commit -m "message"` | enregistrer une version | `git commit -m "feat: détecte la force brute (US-03)"` |

@@ -12,12 +12,12 @@ git config --global user.email "prenom.nom@exemple.fr"
 git config --global core.autocrlf true
 ```
 
-Un seul membre du groupe crée le dépôt sur GitHub : page du modèle `cyberlog2027-etudiant` → **Use this template → Create a new repository** → propriétaire **LPROJET**, nom `cyberlog2027-g1`, case **Include all branches** cochée → *Settings → Collaborators* : ajouter les membres du groupe et l'enseignante.
+Un seul membre du groupe crée le dépôt sur GitHub : page du modèle `cyberlog2027-etudiant` → **Use this template → Create a new repository** → propriétaire **2027-2CIEL**, nom `cyberlog2027-g1`, case **Include all branches** cochée → *Settings → Collaborators* : ajouter les membres du groupe et l'enseignante.
 
 **Chacun** clone (une seule fois) :
 
 ```bash
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
+git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
 cd cyberlog2027-g1
 git status
 git branch -r
