@@ -229,6 +229,7 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 - [Guide du binôme Groupe G14B, B2](02-guides-binomes/guide-g14b-b2.pdf)
 - [Guide du binôme Groupe G14B, B3](02-guides-binomes/guide-g14b-b3.pdf)
 - [Guide du binôme Groupe G14B, B4](02-guides-binomes/guide-g14b-b4.pdf)
+- [Guide Git pas à pas pour débutant complet](04-cours/guide-git-pas-a-pas-debutant.pdf)
 - [Guide détaillé : Git et GitHub pas à pas](04-cours/guide-git-github.pdf)
 - [Guide détaillé : l'intégration continue (CI) avec GitHub Actions](04-cours/guide-integration-continue.pdf)
 
@@ -372,6 +373,7 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 - [Fiche A4 de survie : Git et CMake (CyberLog)](04-cours/fiche-survie-git-cmake.pdf)
 - [Guide : branches, TODO et code fourni](04-cours/guide-branches-et-todo.pdf)
 - [Guide de référence Git et GitHub : mini-projet Cyber (CyberLog 2027)](04-cours/guide-git-reference.pdf)
+- [Guide Git pas à pas pour débutant complet](04-cours/guide-git-pas-a-pas-debutant.pdf)
 - [Guide détaillé : Git et GitHub pas à pas](04-cours/guide-git-github.pdf)
 - [Guide détaillé : l'intégration continue (CI) avec GitHub Actions](04-cours/guide-integration-continue.pdf)
 - [Mémo Git et GitHub : les commandes à copier (étudiants)](04-cours/2027-07-memo-github-commandes-etudiant.pdf)
@@ -380,6 +382,7 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 ### github
 
 - [Guide de référence Git et GitHub : mini-projet Cyber (CyberLog 2027)](04-cours/guide-git-reference.pdf)
+- [Guide Git pas à pas pour débutant complet](04-cours/guide-git-pas-a-pas-debutant.pdf)
 - [Guide détaillé : Git et GitHub pas à pas](04-cours/guide-git-github.pdf)
 - [Guide détaillé : l'intégration continue (CI) avec GitHub Actions](04-cours/guide-integration-continue.pdf)
 - [Mémo Git et GitHub : les commandes à copier (étudiants)](04-cours/2027-07-memo-github-commandes-etudiant.pdf)
